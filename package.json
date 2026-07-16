@@ -1,0 +1,22 @@
+{
+  "name": "api-projeto-sa",
+  "version": "1.0.0",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "better-sqlite3": "^12.11.1",
+    "express": "^4.22.2"
+  },
+  "devDependencies": {
+    "prisma": "^5.22.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
